@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       var promiseobj=new Promise(function(resolve,reject){
+    setTimeout(() => {
+        price=true;
+        if(price){
+           
+            resolve("prise bhetal")
+            
+        }else{
+            reject("price is rejected")
+        }
+    }, 3000);  
+        
+}).then(function(val){
+    console.log("some buying after promise",val);
+
+    
+    
+} ).catch(function(error){
+    console.log("error in ",error);
+       
+}
+);  
+async function fun() {
+await promiseobj;
+console.log("in function fun");
+
+    
+}
+fun();
+    
+       
+       
+       
+       
+    </script>
+</body>
+</html>

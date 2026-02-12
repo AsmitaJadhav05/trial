@@ -1,0 +1,5 @@
+let a=10;
+let b=20;
+let output=a+b;
+console.log(output);
+console.log(typeof(output));
